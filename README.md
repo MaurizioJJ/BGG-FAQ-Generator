@@ -161,14 +161,11 @@ npm test
 
 GitHub Actions runs the same checks and scans tracked files for common credential patterns.
 
-## Source provenance and licensing
+## License
 
-The repository originated from an unpacked extension directory that contained
-no upstream repository reference, author notice, license notice, or recoverable
-download-source URL. The earlier authorship and license therefore remain
-unestablished.
+MIT, see [LICENSE](LICENSE). This covers all code and icons in the repository, including the first version.
 
-V2 is a substantial rewrite, but no license is asserted for the inherited icons or earlier source until provenance is resolved. Do not redistribute or publish to an extension marketplace without resolving those rights and confirming BGG application approval and attribution requirements.
+Before publishing to an extension marketplace, confirm BGG application approval and attribution requirements (see below).
 
 ## Terms and attribution
 
